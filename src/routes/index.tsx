@@ -7,7 +7,6 @@ import { Projects } from "@/components/portfolio/Projects";
 import { Skills } from "@/components/portfolio/Skills";
 import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
-import { ScrollToTop } from "@/components/portfolio/ScrollToTop";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -21,8 +20,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "Smit Parmar — Full Stack Developer" },
       {
         property: "og:description",
-        content:
-          "Building scalable enterprise applications with React, .NET, and Azure.",
+        content: "Building scalable enterprise applications with React, .NET, and Azure.",
       },
     ],
   }),
@@ -31,16 +29,17 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <main className="min-h-screen bg-background text-foreground antialiased">
+    <div className="portfolio" id="top">
       <Navbar />
-      <Hero />
-      <About />
-      <Experience />
-      <Projects />
-      <Skills />
-      <Contact />
+      <main id="main-content" tabIndex={-1}>
+        <Hero />
+        <Projects />
+        <Experience />
+        <About />
+        <Skills />
+        <Contact />
+      </main>
       <Footer />
-      <ScrollToTop />
-    </main>
+    </div>
   );
 }
