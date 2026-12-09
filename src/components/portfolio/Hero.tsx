@@ -9,8 +9,8 @@ export function Hero() {
           Smit Parmar<span>.</span>
         </h1>
         <p className="hero-description">
-          I build enterprise web applications, APIs, and workflow automations with React, .NET, and
-          Azure.
+          I design enterprise applications and integrations, with a focus on cloud automation and
+          AI-assisted workflows.
         </p>
         <div className="hero-actions">
           <a href="#projects" className="action action-primary">
@@ -21,13 +21,13 @@ export function Hero() {
           </a>
         </div>
         <p className="hero-location">
-          <MapPin size={16} aria-hidden="true" /> Ahmedabad, India
+          <MapPin size={16} aria-hidden="true" /> Ahmedabad, Gujarat, India
         </p>
       </div>
 
-      <a className="hero-feature" href="#recruitment-automation">
+      <a className="hero-feature" href="#journai">
         <span className="feature-top">
-          Recruitment automation
+          JournAI · Email quote agent
           <ArrowUpRight size={22} aria-hidden="true" />
         </span>
         <span className="feature-pattern" aria-hidden="true">
@@ -36,10 +36,10 @@ export function Hero() {
           <span />
         </span>
         <span className="feature-result">
-          <strong>70%+</strong>
-          <span>reduction in operational overhead</span>
+          <strong>50–60</strong>
+          <span>multilingual quote requests per day by design</span>
         </span>
-        <span className="feature-company">Binary Republik · Azure Logic Apps</span>
+        <span className="feature-company">Event-driven architecture</span>
       </a>
     </section>
   );

@@ -81,13 +81,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Smit Parmar — Full Stack Developer building scalable enterprise applications with React, .NET, SPFx, and Microsoft Azure.",
+          "Smit Parmar is a full-stack developer focused on enterprise application architecture, cloud automation, and AI-assisted workflows.",
       },
       { name: "author", content: "Smit Parmar" },
       { property: "og:title", content: "Smit Parmar — Full Stack Developer" },
       {
         property: "og:description",
-        content: "Building scalable enterprise applications with React, .NET, and Azure.",
+        content:
+          "Enterprise application architecture, cloud automation, and AI-assisted workflows.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

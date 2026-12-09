@@ -5,7 +5,7 @@ const links = [
   { href: "#projects", label: "Work" },
   { href: "#experience", label: "Experience" },
   { href: "#about", label: "About" },
-  { href: "#skills", label: "Skills" },
+  { href: "#skills", label: "Expertise" },
 ];
 
 export function Navbar() {

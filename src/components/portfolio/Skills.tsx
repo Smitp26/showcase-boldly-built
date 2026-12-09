@@ -1,19 +1,26 @@
-﻿const groups = [
-  { title: "Languages", items: ["C#", "TypeScript", "JavaScript"] },
+const groups = [
   {
-    title: "Frameworks & libraries",
-    items: ["React", "SharePoint Framework (SPFx)", ".NET Web API"],
+    title: "Enterprise applications",
+    items: ["Application design", "API and system integration", "Data integrity"],
   },
-  { title: "Databases", items: ["SQL Server", "MySQL", "PostgreSQL", "MongoDB"] },
-  { title: "Microsoft 365", items: ["SharePoint Online", "Power Apps", "Power Automate"] },
   {
-    title: "Cloud & DevOps",
+    title: "Cloud architecture",
+    items: ["Serverless systems", "Event-driven processing", "Workflow orchestration"],
+  },
+  {
+    title: "Identity & access",
+    items: ["Service identity", "Role-based access", "Secrets management"],
+  },
+  {
+    title: "Delivery & operations",
+    items: ["Release automation", "Environment consistency", "Client-tenant deployments"],
+  },
+  {
+    title: "AI-assisted workflows",
     items: [
-      "Microsoft Azure",
-      "Azure App Service",
-      "Azure Logic Apps",
-      "Azure DevOps",
-      "Microsoft Entra ID",
+      "Human review",
+      "Structured data extraction",
+      "Authenticated access to enterprise data",
     ],
   },
 ];
@@ -22,7 +29,7 @@ export function Skills() {
   return (
     <section id="skills" className="section" aria-labelledby="skills-title" tabIndex={-1}>
       <div className="page-width section-layout">
-        <h2 id="skills-title">Skills</h2>
+        <h2 id="skills-title">Architecture expertise</h2>
         <dl className="skill-list">
           {groups.map(({ title, items }) => (
             <div className="skill-row" key={title}>

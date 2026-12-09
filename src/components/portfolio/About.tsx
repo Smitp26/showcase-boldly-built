@@ -1,12 +1,12 @@
 ﻿const education = [
   {
     degree: "Master of Computer Applications (MCA)",
-    school: "Charotar University of Science and Technology, Gujarat",
+    school: "Charotar University of Science and Technology, Gujarat, India",
     year: "May 2024",
   },
   {
     degree: "Bachelor of Computer Applications (BCA)",
-    school: "Natubhai V. Patel College of Pure and Applied Sciences, Gujarat",
+    school: "Natubhai V. Patel College of Pure and Applied Sciences, Gujarat, India",
     year: "March 2022",
   },
 ];
@@ -26,13 +26,12 @@ export function About() {
           <h2 id="about-title">About me</h2>
           <div className="about-copy">
             <p>
-              I’m a full-stack developer based in Ahmedabad, India. I build and maintain enterprise
-              web applications using React, C#, .NET Web API, SharePoint Framework (SPFx), and
-              Microsoft Azure.
+              I’m a full-stack developer based in Ahmedabad, Gujarat, with over two years of
+              experience designing and building enterprise applications.
             </p>
             <p>
-              My work spans REST APIs, reusable frontend components, and workflow automation with
-              Azure Logic Apps and Power Platform.
+              I focus on how applications, data, and workflows fit together, with an emphasis on
+              secure access, maintainability, and reliable deployments.
             </p>
           </div>
         </div>

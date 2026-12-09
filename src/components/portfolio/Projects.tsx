@@ -1,37 +1,53 @@
-﻿import { Brain, GitMerge, Server, Workflow } from "lucide-react";
+import { Brain, ClipboardList, GitMerge, Mail, Server, Workflow } from "lucide-react";
 
 const projects = [
+  {
+    id: "journai",
+    icon: Mail,
+    title: "JournAI · Logistics Quote Agent",
+    description:
+      "An event-driven, serverless system designed for 50–60 multilingual logistics quote requests per day. It connects incoming email and quote records with AI-assisted drafting for human review.",
+    tags: ["Event-driven processing", "Serverless", "Human review"],
+  },
+  {
+    id: "bluestyle",
+    icon: ClipboardList,
+    title: "BlueStyle · Enterprise Task Management",
+    description:
+      "An enterprise task management system that connects task tracking and workflow automation with secure attachment handling and integrations with external systems.",
+    tags: ["Workflow automation", "Secure document handling", "System integration"],
+  },
   {
     id: "recruitment-automation",
     icon: Workflow,
     title: "Recruitment Workflow Automation",
     description:
-      "Automated manual recruitment workflows with Azure Logic Apps, cutting operational overhead by more than 70%.",
-    tags: ["Azure Logic Apps", "Power Automate", "SharePoint"],
+      "Connected candidate management, interview scheduling, and reporting through automated workflows that streamlined recruitment operations by more than 70%.",
+    tags: ["Workflow orchestration", "Business process automation"],
   },
   {
     id: "recruitment-platform",
     icon: Brain,
     title: "AI-Powered Recruitment Platform",
     description:
-      "Added resume analysis and intelligent email campaigns to recruitment workflows to help recruiters review candidates and improve engagement.",
-    tags: ["React", "C#", ".NET Web API", "AI/LLM", "SQL Server"],
+      "Integrated AI-assisted resume analysis and candidate outreach into recruitment workflows to support candidate review and engagement.",
+    tags: ["AI integration", "Recruitment workflows"],
   },
   {
     id: "deployment-pipelines",
     icon: GitMerge,
-    title: "CI/CD Pipeline Engineering",
+    title: "Deployment Automation",
     description:
-      "Automated Logic App deployments across development, QA, and production, eliminating manual ARM template edits and reducing deployment errors by 40%.",
-    tags: ["Azure DevOps", "ARM Templates", "YAML Pipelines"],
+      "Standardized workflow releases across development, QA, and production. Automated deployments removed manual configuration steps and reduced deployment errors by 40%.",
+    tags: ["Release automation", "Environment consistency"],
   },
   {
     id: "mcp-server",
     icon: Server,
-    title: "MCP Server for AI-Assisted Workflows",
+    title: "Secure Data Access for AI Workflows",
     description:
-      "Built a secure Model Context Protocol server that gives AI tools access to recruitment data through authenticated APIs.",
-    tags: ["C#", ".NET Web API", "MCP", "Entra ID"],
+      "Added a Model Context Protocol (MCP) integration that gives AI tools authenticated access to recruitment data.",
+    tags: ["AI integration", "Authenticated data access"],
   },
 ];
 
@@ -46,10 +62,7 @@ export function Projects() {
       <div className="page-width">
         <div className="section-heading">
           <h2 id="projects-title">Selected work</h2>
-          <p>
-            Production projects in recruitment, automation, and cloud integrations at Binary
-            Republik.
-          </p>
+          <p>Architecture and outcomes from enterprise projects at Binary Republik.</p>
         </div>
         <div className="project-grid">
           {projects.map(({ id, icon: Icon, title, description, tags }) => (
@@ -59,7 +72,7 @@ export function Projects() {
               </span>
               <h3>{title}</h3>
               <p>{description}</p>
-              <ul className="tags" aria-label="Technologies">
+              <ul className="tags" aria-label="Architecture concepts">
                 {tags.map((tag) => (
                   <li key={tag}>{tag}</li>
                 ))}

@@ -9,21 +9,6 @@ import { Contact } from "@/components/portfolio/Contact";
 import { Footer } from "@/components/portfolio/Footer";
 
 export const Route = createFileRoute("/")({
-  head: () => ({
-    meta: [
-      { title: "Smit Parmar — Full Stack Developer" },
-      {
-        name: "description",
-        content:
-          "Full Stack Developer building scalable enterprise applications with React, .NET, SPFx, and Microsoft Azure.",
-      },
-      { property: "og:title", content: "Smit Parmar — Full Stack Developer" },
-      {
-        property: "og:description",
-        content: "Building scalable enterprise applications with React, .NET, and Azure.",
-      },
-    ],
-  }),
   component: Index,
 });
 

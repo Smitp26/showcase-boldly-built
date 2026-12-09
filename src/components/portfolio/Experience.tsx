@@ -5,11 +5,9 @@
     location: "Ahmedabad, India",
     period: "Aug 2024 – Present",
     contributions: [
-      "Built enterprise apps and reusable SharePoint components with React, SPFx, and Microsoft Graph.",
-      "Developed C# and .NET Web API services backed by SQL Server for candidate management, interview scheduling, and reporting.",
-      "Automated recruitment workflows and Logic App deployments across development, QA, and production.",
-      "Added resume analysis and email campaign features, and built a secure MCP server for AI-assisted recruitment workflows.",
-      "Worked with teammates on testing, code reviews, deployments, and resolving production issues.",
+      "Designed enterprise applications and integrations spanning recruitment, logistics quotations, and task management.",
+      "Contributed to event-driven quotation workflows with human review and to task management workflows with secure access to attachments.",
+      "Designed cloud workflow and deployment automation across development, QA, production, and client tenants.",
     ],
   },
   {
@@ -17,9 +15,7 @@
     role: "Trainee",
     location: "Vadodara, India",
     period: "Jan 2024 – Jun 2024",
-    contributions: [
-      "Gained hands-on experience with software development practices and enterprise application workflows.",
-    ],
+    contributions: [],
   },
 ];
 
@@ -41,11 +37,13 @@ export function Experience() {
                   <span>{location}</span>
                 </p>
               </header>
-              <ul>
-                {contributions.map((contribution) => (
-                  <li key={contribution}>{contribution}</li>
-                ))}
-              </ul>
+              {contributions.length > 0 && (
+                <ul>
+                  {contributions.map((contribution) => (
+                    <li key={contribution}>{contribution}</li>
+                  ))}
+                </ul>
+              )}
             </article>
           ))}
         </div>
